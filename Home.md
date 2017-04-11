@@ -28,8 +28,7 @@ instructions for running Singularity on the cluster. The Singularity
 documentation is very helpful, so we suggest you invest some time
 reading through it as well.
 
-[Bootstrapping a Singularity Image]{style="line-height: 70px;"}
----------------------------------------------------------------
+# Bootstrapping a Singularity Image
 
 Once you have [installed Singularity on your own Linux machine or
 virtual machine](http://singularity.lbl.gov/install-linux), you are
@@ -80,8 +79,8 @@ option and specify the size in MiB (e.g. *sudo singularity create --size
 based on the spec file you created above.
 
 
-[Using docker2singularity Container]{style="line-height: 70px;"}
-------------------------------------------------------------------------
+# Using docker2singularity Container
+
 [Singularityware](https://github.com/singularityware/docker2singularity)
 provides a Docker image expressly for converting
 Docker images to singularity images. This is especially useful for 
@@ -100,8 +99,7 @@ docker run \
 The resulting `.img` file can now be copied to the cluster for use.
 
 
-[Running a Singularity Image on the Cluster]{style="line-height: 70px;"}
-------------------------------------------------------------------------
+# Running a Singularity Image on the Cluster
 
 Once you have successfully created your image, you can shell into it
 with the following command:
@@ -178,8 +176,7 @@ Singularity.ubuntu14-accre.img> $ exit
 [jill@vmps10 ~]$
 ```
 
-[Building a Singularity Image with GPUs Enabled]{style="line-height: 70px;"}
-----------------------------------------------------------------------------
+# Building a Singularity Image with GPUs Enabled
 
 From [NIVDIA's GitHub](https://github.com/NVIDIA/nvidia-docker/wiki/Why%20NVIDIA%20Docker):
 
