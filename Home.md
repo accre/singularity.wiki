@@ -215,7 +215,7 @@ all the necessary files, creates symlinks for them, installs them
 in predictable locations, and finally sets some environment variables
 to be present inside the Singularity container. 
 
-```bash
+``` {.outline}
 %setup
     # Runs from outside the container during Bootstrap
 
@@ -260,7 +260,7 @@ export PATH LD_LIBRARY_PATH
 ```
 
 The `%post` phase runs inside the Singularity container, as before:
-```bash
+``` {.outline}
 %post
     # Runs within the container during Bootstrap
 
@@ -318,7 +318,7 @@ a single pip command.
 
 The runscript for this singularity image is: 
 
-```bash
+``` {.outline}
 %runscript
     # When executed, the container will run a Jupyter notebook on the specified port 
 
@@ -339,14 +339,14 @@ The runscript for this singularity image is:
 
 Thus, the command to launch the singularity container is:
 
-```bash
+``` {.outline}
 singularity run singularity-images/tensorflow-1.0-jupyter-gpu.img 9999
 ```
 
 Putting it all together, these commands can be rolled into a SLURM batch 
 script:
 
-```bash
+``` {.outline}
 #!/bin/bash
 
 #SBATCH --mem=10G  # Total memory (RAM) required, per node
@@ -369,7 +369,7 @@ singularity run /scratch/singularity-images/tensorflow-1.0-jupyter-gpu.img $PORT
 To use the Jupyter notebook on your local machine, from a separate terminal window, 
 create a secure shell connection to accre with port forwarding:
 
-```bash
+``` {.outline}
 ssh -N -L 8888:gpu00XX:9999. 
 ```
 
